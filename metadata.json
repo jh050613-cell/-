@@ -1,0 +1,6 @@
+{
+  "name": "두더지 톡톡 · 파스텔 보드게임",
+  "description": "닉네임만으로 즐기는 30초 파스텔 보드게임 테마 두더지 잡기. 콤보 보너스, Web Audio 효과음, 브라우저 Top 10 랭킹 지원.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
